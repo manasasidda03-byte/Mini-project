@@ -1,1 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f6ff;
+    color: #211638;
+}
+
+/* NAVBAR */
+header {
+    height: 85px;
+    padding: 0 20px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+span {
+    color: #5279ee;
+}
+
+nav a {
+    text-decoration: none;
+    color: #302b40;
+    margin-left: 20px;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+nav .active, nav a:hover {
+    background: linear-gradient(90deg,#8050ed,#397ff0);
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px 20px;
+    color: white;
+    background:
+    linear-gradient(110deg,#201634dd,#a21a70cc),
+    url("https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3")
+    center/cover;
+    min-height: 740px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid #ffffff80;
+    background: #ffffff30;
+    border-radius: 30px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 95px;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #5684fa;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 21px;
+    line-height: 1.6;
+    color: #eee;
+}
+
+.btn {
+    display: inline-block;
+    margin: 25px 8px;
+    padding: 18px 38px;
+    border-radius: 40px;
+    background: linear-gradient(90deg,#7950ef,#3885f5);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.white {
+    background: #fff;
+    color: #794bd8;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.stats div {
+    background: #ffffff25;
+    border: 1px solid #ffffff50;
+    padding: 25px;
+    width: 165px;
+    border-radius: 18px;
+    font-size: 17px;
+}
+
+.stats h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* SPOTLIGHT */
+.spotlight {
+    display: flex;
+    margin: 0 17px;
+    background: linear-gradient(120deg,#281642,#5920a5);
+    color: white;
+    border-radius: 30px;
+    overflow: hidden;
+    min-height: 455px;
+}
+
+.spot-text {
+    flex: 1;
+    padding: 60px;
+}
+
+.spot-text h4 {
+    color: pink;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.spot-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.spot-text p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.spotlight img {
+    width: 45%;
+    object-fit: cover;
+}
+
+/* UPCOMING EVENTS */
+.events {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.events h1, .why h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.events > p, .why > p {
+    color: #777;
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 31%;
+    min-width: 250px;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 20px 25px;
+}
+
+.content label {
+    display: none;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 5px 0 15px;
+}
+
+.card b {
+    display: inline-block;
+    color: #8248dd;
+    background: #f3edff;
+    padding: 8px 15px;
+    border-radius: 25px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #8045d9;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.explore {
+    margin-top: 60px;
+}
+
+/* WHY SECTION */
+.why {
+    background: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.why-card {
+    flex: 1;
+    min-width: 250px;
+    background: #fff;
+    padding: 40px 35px;
+    text-align: left;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px #00000008;
+}
+
+.icon {
+    width: 70px;
+    height: 70px;
+    padding: 12px;
+    text-align: center;
+    font-size: 35px;
+    color: white;
+    border-radius: 18px;
+}
+
+.blue { background: #4285ef; }
+.pink { background: #e83b91; }
+.purple { background: #8550eb; }
+
+.why-card h3 {
+    margin: 25px 0 15px;
+    font-size: 22px;
+}
+
+.why-card p {
+    color: #777;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* REGISTRATION */
+.registration {
+    text-align: center;
+    padding: 70px 20px;
+    background: #f7f5ff;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(120deg,#211638,#45144f);
+    color: white;
+    padding: 80px 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+footer div {
+    flex: 1;
+    min-width: 200px;
+}
+
+footer h3 {
+    margin-bottom: 25px;
+}
+
+footer p {
+    color: #ddd;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+footer a {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    margin: 15px 0;
+}
+
+.copyright {
+    flex-basis: 100%;
+    text-align: center;
+    border-top: 1px solid #ffffff30;
+    padding-top: 25px;
+}
+
+/* MOBILE */
+@media(max-width:768px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 4px;
+        padding: 8px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero {
+        padding-top: 70px;
+    }
+
+    .spotlight {
+        flex-direction: column;
+    }
+
+    .spot-text {
+        padding: 30px;
+    }
+
+    .spotlight img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
